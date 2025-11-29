@@ -1,0 +1,49 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ----------------------------------------------
+   Custom Global Reset / Defaults (safe)
+---------------------------------------------- */
+
+/* Ensures full-height layout for App.jsx */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #f8fafc; /* Tailwind's slate-50 */
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Smooth scrolling for whole app */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Ensure forms look consistent */
+input, textarea, select, button {
+  font-family: inherit;
+}
+
+/* Useful global class to hide scrollbars (optional) */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Opt-in dark mode (if you want) */
+/*
+:root {
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+  }
+}
+*/
